@@ -64,7 +64,7 @@ The dataset consists of three CSV files:
 - Highest sales occur during **festive occasions** (Diwali, Rakshabandhan, Valentine’s Day).  
 - **Soft toys, sweets, and colors** are the top categories driving revenue.  
 - **Average delivery time** ≈ 5–6 days.  
-- Customers spend **₹3,500 on average per order**.  
+- Customers spend **$3,500 on average per order**.  
 - Most orders are placed in the **evening (7–8 PM)**.  
 
 ---
